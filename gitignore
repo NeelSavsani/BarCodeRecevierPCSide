@@ -1,0 +1,79 @@
+############################
+# Visual Studio / .NET
+############################
+
+# User-specific files
+.vs/
+*.user
+*.rsuser
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build results
+bin/
+obj/
+[Bb]uild/
+[Bb]uilds/
+
+# Debug / Release folders
+Debug/
+Release/
+x64/
+x86/
+ARM/
+ARM64/
+
+# .NET Core
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Rider / VS Code
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# NuGet
+*.nupkg
+packages/
+.nuget/
+
+############################
+# EXCEPTIONS (IMPORTANT)
+############################
+
+# Include solution and project files
+!*.sln
+!*.csproj
+!*.fsproj
+!*.vbproj
+
+# Include source code
+!**/*.cs
+
+# Include config files
+!**/*.config
+!**/*.json
+!appsettings*.json
+
+# Include resources
+!**/*.resx
+
+# Include images/assets
+!**/*.png
+!**/*.jpg
+!**/*.jpeg
+!**/*.svg
+!**/*.ico
+
+# Include README and docs
+!README.md
+!**/*.md

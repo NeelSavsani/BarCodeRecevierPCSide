@@ -1,0 +1,14 @@
+D:\Neel\Project\EXPIROCHAIN\BarcodeReceiverPCSide\bin\Debug\BarcodeReceiverPCSide.exe.config
+D:\Neel\Project\EXPIROCHAIN\BarcodeReceiverPCSide\bin\Debug\BarcodeReceiverPCSide.exe
+D:\Neel\Project\EXPIROCHAIN\BarcodeReceiverPCSide\bin\Debug\BarcodeReceiverPCSide.pdb
+D:\Neel\Project\EXPIROCHAIN\BarcodeReceiverPCSide\bin\Debug\zxing.dll
+D:\Neel\Project\EXPIROCHAIN\BarcodeReceiverPCSide\bin\Debug\zxing.presentation.dll
+D:\Neel\Project\EXPIROCHAIN\BarcodeReceiverPCSide\bin\Debug\zxing.xml
+D:\Neel\Project\EXPIROCHAIN\BarcodeReceiverPCSide\bin\Debug\zxing.presentation.xml
+D:\Neel\Project\EXPIROCHAIN\BarcodeReceiverPCSide\obj\Debug\BarcodeReceiverPCSide.csproj.AssemblyReference.cache
+D:\Neel\Project\EXPIROCHAIN\BarcodeReceiverPCSide\obj\Debug\BarcodeReceiverPCSide.Properties.Resources.resources
+D:\Neel\Project\EXPIROCHAIN\BarcodeReceiverPCSide\obj\Debug\BarcodeReceiverPCSide.csproj.GenerateResource.cache
+D:\Neel\Project\EXPIROCHAIN\BarcodeReceiverPCSide\obj\Debug\BarcodeReceiverPCSide.csproj.CoreCompileInputs.cache
+D:\Neel\Project\EXPIROCHAIN\BarcodeReceiverPCSide\obj\Debug\BarcodeR.21B6F6D6.Up2Date
+D:\Neel\Project\EXPIROCHAIN\BarcodeReceiverPCSide\obj\Debug\BarcodeReceiverPCSide.exe
+D:\Neel\Project\EXPIROCHAIN\BarcodeReceiverPCSide\obj\Debug\BarcodeReceiverPCSide.pdb
